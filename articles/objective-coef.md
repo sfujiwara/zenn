@@ -7,7 +7,7 @@ topics:
   - "math"
   - "python"
   - "数理最適化"
-published: false
+published: true
 ---
 
 # はじめに
