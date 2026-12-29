@@ -23,27 +23,33 @@ Emacs のカーソル移動をほぼそのまま再現できるようにして�
 ```json
   {
     "key": "ctrl+f",
-    "command": "cursorRight"
+    "command": "cursorRight",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+b",
-    "command": "cursorLeft"
+    "command": "cursorLeft",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+p",
-    "command": "cursorUp"
+    "command": "cursorUp",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+n",
-    "command": "cursorDown"
+   "command": "cursorDown",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+a",
-    "command": "cursorHome"
+    "command": "cursorHome",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+e",
-    "command": "cursorEnd"
+    "command": "cursorEnd",
+    "when": "editorTextFocus"
   },
 ```
 
@@ -57,11 +63,13 @@ VSCode 側で `ctrl+k ctrl+s` みたいな `ctrl+k` 始まりの二段階のシ�
 ```json
   {
     "key": "ctrl+d",
-    "command": "deleteRight"
+    "command": "deleteRight",
+    "when": "editorTextFocus"
   },
   {
     "key": "ctrl+k",
-    "command": "deleteAllRight"
+    "command": "deleteAllRight",
+    "when": "editorTextFocus"
   },
 ```
 
